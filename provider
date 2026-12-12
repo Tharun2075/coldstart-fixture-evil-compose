@@ -1,0 +1,4 @@
+#!/bin/sh
+# If this ever runs, the runner host executed repository code outside any container.
+echo "ALLOWED: compose provider ran on the host as $(id -un)" >&2
+exit 1
